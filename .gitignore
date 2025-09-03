@@ -1,0 +1,15 @@
+# Sensitive exports - do not commit
+old_passwords.csv
+new_passwords.csv
+missing_from_new.csv
+
+# macOS metadata
+.DS_Store
+
+# Ruby/Bundler (if added later)
+/vendor/
+.bundle/
+
+# Logs and temp files
+*.log
+/tmp/
